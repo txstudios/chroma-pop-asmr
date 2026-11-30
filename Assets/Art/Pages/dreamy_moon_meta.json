@@ -1,0 +1,74 @@
+{
+  "id": "dreamy_moon",
+  "regions": [
+    {
+      "id": 1,
+      "name": "Crescent Moon",
+      "suggestedHex": "#FFD166",
+      "centroidX": 0.327,
+      "centroidY": 0.561
+    },
+    {
+      "id": 2,
+      "name": "Nightcap",
+      "suggestedHex": "#B388FF",
+      "centroidX": 0.571,
+      "centroidY": 0.780
+    },
+    {
+      "id": 3,
+      "name": "Cap Pom-Pom",
+      "suggestedHex": "#FFF1E6",
+      "centroidX": 0.723,
+      "centroidY": 0.711
+    },
+    {
+      "id": 4,
+      "name": "Fluffy Cloud",
+      "suggestedHex": "#E0F4FF",
+      "centroidX": 0.470,
+      "centroidY": 0.307
+    },
+    {
+      "id": 5,
+      "name": "Hanging Star",
+      "suggestedHex": "#FFE66D",
+      "centroidX": 0.225,
+      "centroidY": 0.738
+    },
+    {
+      "id": 6,
+      "name": "Charm Star",
+      "suggestedHex": "#FFB3C6",
+      "centroidX": 0.718,
+      "centroidY": 0.553
+    }
+  ],
+  "tracePoints": [
+    { "x": 0.520, "y": 0.822 },
+    { "x": 0.625, "y": 0.815 },
+    { "x": 0.715, "y": 0.760 },
+    { "x": 0.752, "y": 0.710 },
+    { "x": 0.715, "y": 0.678 },
+    { "x": 0.595, "y": 0.738 },
+    { "x": 0.495, "y": 0.735 },
+    { "x": 0.435, "y": 0.655 },
+    { "x": 0.445, "y": 0.545 },
+    { "x": 0.515, "y": 0.445 },
+    { "x": 0.618, "y": 0.388 },
+    { "x": 0.725, "y": 0.390 },
+    { "x": 0.793, "y": 0.410 },
+    { "x": 0.720, "y": 0.312 },
+    { "x": 0.720, "y": 0.245 },
+    { "x": 0.655, "y": 0.224 },
+    { "x": 0.470, "y": 0.224 },
+    { "x": 0.275, "y": 0.224 },
+    { "x": 0.218, "y": 0.268 },
+    { "x": 0.255, "y": 0.335 },
+    { "x": 0.236, "y": 0.460 },
+    { "x": 0.242, "y": 0.585 },
+    { "x": 0.295, "y": 0.695 },
+    { "x": 0.388, "y": 0.778 },
+    { "x": 0.520, "y": 0.822 }
+  ]
+}

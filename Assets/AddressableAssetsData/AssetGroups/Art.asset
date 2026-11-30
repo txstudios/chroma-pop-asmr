@@ -1,0 +1,202 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Art
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Art
+  m_GUID: d49095a5cab84b7d79e4b38c593c3b25
+  m_SerializeEntries:
+  - m_GUID: 1636c2c549761ecce8633802eadbdddc
+    m_Address: dreamy_moon_meta
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1b220d4eea7448d9f8cdcde241faae82
+    m_Address: boba_cup_outline
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2154faba1dcdbc722b3f27426c676853
+    m_Address: boba_cup_meta
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 215ca4d42224c42f086caba3ccc55574
+    m_Address: boba_cup_regions
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25996d697359df8af8fd999f8e811072
+    m_Address: sunny_flamingo_regions
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3826888ed994e714baa81521f64ee74e
+    m_Address: magic_mushroom_outline
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4050fc40fa6119239803306699624bf3
+    m_Address: retro_camera_regions
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 40a587ad14649c3aa9787e26bbd019f4
+    m_Address: potted_monstera_outline
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48c98542417d29054828e1ca5bda41d3
+    m_Address: sleepy_cat_outline
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 63c1f9be1e6c7813293fe3727b11e3bc
+    m_Address: pen_pastel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6a1e49345feeb6f7297c15e9811bfbce
+    m_Address: sunny_flamingo_meta
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 736d1275cd9633eb794f0b0ef61cb872
+    m_Address: potted_monstera_regions
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cb324e7a50ca1b52a79d6c3939a4954
+    m_Address: retro_camera_meta
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 821cddb11ad0fa2af946d8d784a4ebe1
+    m_Address: pen_neon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8910b563724228be292512fe3408c88c
+    m_Address: pen_classic
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 91e194f4cc488ccfcaf405265d28e117
+    m_Address: magic_mushroom_regions
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 933e0a675c7e6fec89afd3e206dd0bba
+    m_Address: potted_monstera_meta
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9589f15a2f923177cae8c97c106cc17e
+    m_Address: ice_cream_sundae_outline
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 992f1b61373e5cdfaa6c806fe6083ac3
+    m_Address: ice_cream_sundae_meta
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d16f9170bc0afb3d94106b0c79daac9
+    m_Address: dreamy_moon_regions
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a4ad358df6fbce7d3a06a970e0a721c3
+    m_Address: pen_starlight
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae42f07b4bba84b7d8203294acec0385
+    m_Address: sunny_flamingo_outline
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af4609e0669549b0ea7c34d4b7d62b56
+    m_Address: magic_mushroom_meta
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0f053626f4bc6cdba8dc3937d9ce159
+    m_Address: pen_gold
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be7589eb375aa2054bea6e377424bc27
+    m_Address: ice_cream_sundae_regions
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e43ef234ae1a1b9fda74f46835931581
+    m_Address: sleepy_cat_meta
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f18f5d2f61cffc537ad87cc0c5177dc2
+    m_Address: dreamy_moon_outline
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f2aa84dd5ece4ab17b544f34931351bd
+    m_Address: sleepy_cat_regions
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f4e376a294332f7a2967477f4e4d9471
+    m_Address: retro_camera_outline
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - art
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1625876d838148e2dbc3833f01d75a99, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 13ebe4be7a489ea5da10cdf762c77f9a, type: 2}
+    - {fileID: 11400000, guid: 7c8d1ccc4dee9c6c39347be869da2fe6, type: 2}
+    m_SchemaDisplayOrder:
+    - Art_BundledAssetGroupSchema
+    - Art_ContentUpdateGroupSchema
+  m_IncludeInBuild: 1
+  m_IncludeInBuildMigrated: 1

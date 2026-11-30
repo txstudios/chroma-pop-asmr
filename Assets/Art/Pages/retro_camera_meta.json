@@ -1,0 +1,83 @@
+{
+  "id": "retro_camera",
+  "regions": [
+    {
+      "id": 1,
+      "name": "Top Housing",
+      "suggestedHex": "#FF8FA3",
+      "centroidX": 0.500,
+      "centroidY": 0.738
+    },
+    {
+      "id": 2,
+      "name": "Flash Lamp",
+      "suggestedHex": "#FFD166",
+      "centroidX": 0.299,
+      "centroidY": 0.706
+    },
+    {
+      "id": 3,
+      "name": "Viewfinder",
+      "suggestedHex": "#A8DADC",
+      "centroidX": 0.715,
+      "centroidY": 0.706
+    },
+    {
+      "id": 4,
+      "name": "Lower Body",
+      "suggestedHex": "#FFF1E6",
+      "centroidX": 0.278,
+      "centroidY": 0.461
+    },
+    {
+      "id": 5,
+      "name": "Rainbow Stripe",
+      "suggestedHex": "#6FA8FF",
+      "centroidX": 0.500,
+      "centroidY": 0.377
+    },
+    {
+      "id": 6,
+      "name": "Lens Bezel",
+      "suggestedHex": "#CDB4DB",
+      "centroidX": 0.391,
+      "centroidY": 0.551
+    },
+    {
+      "id": 7,
+      "name": "Lens Glass",
+      "suggestedHex": "#7BDFF2",
+      "centroidX": 0.500,
+      "centroidY": 0.551
+    },
+    {
+      "id": 8,
+      "name": "Instant Photo",
+      "suggestedHex": "#FFE5EC",
+      "centroidX": 0.500,
+      "centroidY": 0.238
+    }
+  ],
+  "tracePoints": [
+    { "x": 0.244, "y": 0.790 },
+    { "x": 0.500, "y": 0.790 },
+    { "x": 0.756, "y": 0.790 },
+    { "x": 0.814, "y": 0.731 },
+    { "x": 0.814, "y": 0.580 },
+    { "x": 0.814, "y": 0.400 },
+    { "x": 0.756, "y": 0.341 },
+    { "x": 0.656, "y": 0.341 },
+    { "x": 0.656, "y": 0.235 },
+    { "x": 0.656, "y": 0.158 },
+    { "x": 0.631, "y": 0.135 },
+    { "x": 0.369, "y": 0.135 },
+    { "x": 0.344, "y": 0.158 },
+    { "x": 0.344, "y": 0.235 },
+    { "x": 0.344, "y": 0.341 },
+    { "x": 0.244, "y": 0.341 },
+    { "x": 0.186, "y": 0.400 },
+    { "x": 0.186, "y": 0.580 },
+    { "x": 0.186, "y": 0.731 },
+    { "x": 0.244, "y": 0.790 }
+  ]
+}

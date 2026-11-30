@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "brush_marker",
+    "displayName": "Smooth Marker",
+    "iconKey": "icon_brush",
+    "modeIndex": 0,
+    "grainStrength": 0.08,
+    "glitterStrength": 0.0,
+    "unlockCost": 0,
+    "isDefault": true
+  },
+  {
+    "_id": "brush_crayon",
+    "displayName": "Wax Crayon",
+    "iconKey": "icon_crayon",
+    "modeIndex": 1,
+    "grainStrength": 0.85,
+    "glitterStrength": 0.0,
+    "unlockCost": 0,
+    "isDefault": true
+  },
+  {
+    "_id": "brush_glitter",
+    "displayName": "Shimmer Glitter",
+    "iconKey": "icon_glitter",
+    "modeIndex": 2,
+    "grainStrength": 0.15,
+    "glitterStrength": 1.0,
+    "unlockCost": 60,
+    "isDefault": false
+  }
+]

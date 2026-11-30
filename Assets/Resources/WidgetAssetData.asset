@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfa2eb70df2f92adb9a79dfe476b41b9, type: 3}
+  m_Name: WidgetAssetData
+  m_EditorClassIdentifier: com.uni-tx.resources::UniTx.Resources.AssetData
+  _id: WidgetAssetData
+  _assets:
+  - _key: HomeGalleryWidget
+    _reference:
+      m_AssetGUID: 2a71969c5adddefd78a11d2c6d2454d7
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - _key: ColoringGameplayWidget
+    _reference:
+      m_AssetGUID: 71c88ff285b6167b7bef2c6846e9a0ce
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - _key: LevelCompleteWidget
+    _reference:
+      m_AssetGUID: 828f46bb00611a5ec9089b85d5461f11
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - _key: PenShopWidget
+    _reference:
+      m_AssetGUID: 8b9353547992b206eaf919c041990828
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - _key: SettingsWidget
+    _reference:
+      m_AssetGUID: e3219a50a131e9d9a91185eb56fc9d68
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0

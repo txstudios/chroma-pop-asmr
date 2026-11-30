@@ -1,0 +1,73 @@
+{
+  "id": "boba_cup",
+  "regions": [
+    {
+      "id": 1,
+      "name": "Boba Straw",
+      "suggestedHex": "#FF6B8B",
+      "centroidX": 0.540,
+      "centroidY": 0.841
+    },
+    {
+      "id": 2,
+      "name": "Dome Lid",
+      "suggestedHex": "#E0F4FF",
+      "centroidX": 0.500,
+      "centroidY": 0.706
+    },
+    {
+      "id": 3,
+      "name": "Milk Tea",
+      "suggestedHex": "#FFE5EC",
+      "centroidX": 0.500,
+      "centroidY": 0.540
+    },
+    {
+      "id": 4,
+      "name": "Cup Sleeve",
+      "suggestedHex": "#FFB3C6",
+      "centroidX": 0.500,
+      "centroidY": 0.414
+    },
+    {
+      "id": 5,
+      "name": "Berry Swirl",
+      "suggestedHex": "#FF8FA3",
+      "centroidX": 0.500,
+      "centroidY": 0.263
+    },
+    {
+      "id": 6,
+      "name": "Boba Pearls",
+      "suggestedHex": "#6D597A",
+      "centroidX": 0.500,
+      "centroidY": 0.196
+    }
+  ],
+  "tracePoints": [
+    { "x": 0.525, "y": 0.873 },
+    { "x": 0.576, "y": 0.861 },
+    { "x": 0.556, "y": 0.807 },
+    { "x": 0.625, "y": 0.790 },
+    { "x": 0.688, "y": 0.735 },
+    { "x": 0.712, "y": 0.644 },
+    { "x": 0.730, "y": 0.621 },
+    { "x": 0.707, "y": 0.602 },
+    { "x": 0.697, "y": 0.604 },
+    { "x": 0.685, "y": 0.478 },
+    { "x": 0.672, "y": 0.351 },
+    { "x": 0.656, "y": 0.194 },
+    { "x": 0.598, "y": 0.146 },
+    { "x": 0.402, "y": 0.146 },
+    { "x": 0.344, "y": 0.194 },
+    { "x": 0.328, "y": 0.351 },
+    { "x": 0.315, "y": 0.478 },
+    { "x": 0.303, "y": 0.604 },
+    { "x": 0.270, "y": 0.621 },
+    { "x": 0.288, "y": 0.644 },
+    { "x": 0.312, "y": 0.735 },
+    { "x": 0.375, "y": 0.790 },
+    { "x": 0.490, "y": 0.810 },
+    { "x": 0.525, "y": 0.873 }
+  ]
+}
