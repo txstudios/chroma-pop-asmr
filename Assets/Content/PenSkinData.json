@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "pen_classic",
+    "displayName": "Classic Marker",
+    "spriteKey": "pen_classic",
+    "unlockCost": 0,
+    "accentHex": "#FF6B8B",
+    "sortOrder": 1,
+    "isDefault": true
+  },
+  {
+    "_id": "pen_pastel",
+    "displayName": "Pastel Pencil",
+    "spriteKey": "pen_pastel",
+    "unlockCost": 40,
+    "accentHex": "#FFD166",
+    "sortOrder": 2,
+    "isDefault": false
+  },
+  {
+    "_id": "pen_gold",
+    "displayName": "Golden Nib",
+    "spriteKey": "pen_gold",
+    "unlockCost": 90,
+    "accentHex": "#F4B942",
+    "sortOrder": 3,
+    "isDefault": false
+  },
+  {
+    "_id": "pen_starlight",
+    "displayName": "Starlight Wand",
+    "spriteKey": "pen_starlight",
+    "unlockCost": 140,
+    "accentHex": "#B388FF",
+    "sortOrder": 4,
+    "isDefault": false
+  },
+  {
+    "_id": "pen_neon",
+    "displayName": "Neon Stylus",
+    "spriteKey": "pen_neon",
+    "unlockCost": 200,
+    "accentHex": "#00E5FF",
+    "sortOrder": 5,
+    "isDefault": false
+  }
+]

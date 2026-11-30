@@ -1,0 +1,81 @@
+{
+  "id": "ice_cream_sundae",
+  "regions": [
+    {
+      "id": 1,
+      "name": "Cherry",
+      "suggestedHex": "#FF4D6D",
+      "centroidX": 0.500,
+      "centroidY": 0.845
+    },
+    {
+      "id": 2,
+      "name": "Whipped Cream",
+      "suggestedHex": "#FFF8F0",
+      "centroidX": 0.500,
+      "centroidY": 0.770
+    },
+    {
+      "id": 3,
+      "name": "Strawberry Scoop",
+      "suggestedHex": "#FF8FA3",
+      "centroidX": 0.500,
+      "centroidY": 0.629
+    },
+    {
+      "id": 4,
+      "name": "Mint Scoop",
+      "suggestedHex": "#95E1D3",
+      "centroidX": 0.337,
+      "centroidY": 0.553
+    },
+    {
+      "id": 5,
+      "name": "Vanilla Scoop",
+      "suggestedHex": "#FFE66D",
+      "centroidX": 0.663,
+      "centroidY": 0.553
+    },
+    {
+      "id": 6,
+      "name": "Wafer Cookie",
+      "suggestedHex": "#F4A261",
+      "centroidX": 0.662,
+      "centroidY": 0.717
+    },
+    {
+      "id": 7,
+      "name": "Sundae Cup",
+      "suggestedHex": "#A8DADC",
+      "centroidX": 0.500,
+      "centroidY": 0.365
+    }
+  ],
+  "tracePoints": [
+    { "x": 0.500, "y": 0.883 },
+    { "x": 0.540, "y": 0.845 },
+    { "x": 0.595, "y": 0.790 },
+    { "x": 0.640, "y": 0.785 },
+    { "x": 0.718, "y": 0.720 },
+    { "x": 0.680, "y": 0.650 },
+    { "x": 0.725, "y": 0.580 },
+    { "x": 0.751, "y": 0.497 },
+    { "x": 0.725, "y": 0.370 },
+    { "x": 0.625, "y": 0.285 },
+    { "x": 0.538, "y": 0.255 },
+    { "x": 0.635, "y": 0.175 },
+    { "x": 0.654, "y": 0.141 },
+    { "x": 0.346, "y": 0.141 },
+    { "x": 0.365, "y": 0.175 },
+    { "x": 0.462, "y": 0.255 },
+    { "x": 0.375, "y": 0.285 },
+    { "x": 0.275, "y": 0.370 },
+    { "x": 0.249, "y": 0.497 },
+    { "x": 0.275, "y": 0.580 },
+    { "x": 0.374, "y": 0.635 },
+    { "x": 0.388, "y": 0.725 },
+    { "x": 0.415, "y": 0.805 },
+    { "x": 0.460, "y": 0.845 },
+    { "x": 0.500, "y": 0.883 }
+  ]
+}

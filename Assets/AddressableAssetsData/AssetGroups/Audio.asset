@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Audio
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Audio
+  m_GUID: e754061d7f0c5b7f99bddef2880b4116
+  m_SerializeEntries:
+  - m_GUID: 0a1fd9114d01e15949a13ec08063375f
+    m_Address: sfx_pop_region
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ecb4c5e96dca43fe992cca1ddc19705
+    m_Address: sfx_swatch_click
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60c7883cc9691c12089b2397443cdc1a
+    m_Address: sfx_pencil_trace
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6756dab3a247e3d919b9425eaf08f0d7
+    m_Address: bgm_lofi_zen
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f088294733f3d3389a7ecab2910493d
+    m_Address: sfx_level_complete
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71027ad124045c27db7e610c06a3563a
+    m_Address: sfx_unlock_pen
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 761ecbcb8e7b256e59046485360e77c0
+    m_Address: sfx_marker_loop
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - audio
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1625876d838148e2dbc3833f01d75a99, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: b05a8e5b6303405228f327dcefb449d8, type: 2}
+    - {fileID: 11400000, guid: 620cf412788444b39ac846c7ecb99f15, type: 2}
+    m_SchemaDisplayOrder:
+    - Audio_BundledAssetGroupSchema
+    - Audio_ContentUpdateGroupSchema
+  m_IncludeInBuild: 1
+  m_IncludeInBuildMigrated: 1

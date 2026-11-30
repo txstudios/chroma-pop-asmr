@@ -14,7 +14,6 @@
     "com.ivanmurzak.unity.mcp.tilemap": "2.0.1",
     "com.ivanmurzak.unity.mcp.timeline": "2.0.1",
     "com.uni-tx.audio": "https://github.com/uni-tx/kit.git?path=/com.uni-tx.audio#audio@1.11.0",
-    "com.uni-tx.bootstrap": "https://github.com/uni-tx/kit.git?path=/com.uni-tx.bootstrap#bootstrap@1.11.0",
     "com.uni-tx.content": "https://github.com/uni-tx/kit.git?path=/com.uni-tx.content#content@1.11.0",
     "com.uni-tx.core": "https://github.com/uni-tx/kit.git?path=/com.uni-tx.core#core@1.11.0",
     "com.uni-tx.events": "https://github.com/uni-tx/kit.git?path=/com.uni-tx.events#events@1.11.0",

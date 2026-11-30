@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Content
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Content
+  m_GUID: 628e3499d0e10645e8147c31aa5f880a
+  m_SerializeEntries:
+  - m_GUID: 4e18ec4c3dd6532b1b9c1715aabaa051
+    m_Address: PenSkinData
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - content
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e28f7e57d1c38861bd9e47926744066
+    m_Address: PageData
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - content
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f16cca0ee72795df59bce6989cb3568d
+    m_Address: BrushStyleData
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - content
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1625876d838148e2dbc3833f01d75a99, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 8c448baf8083b6fb4b5929ff02a49a22, type: 2}
+    - {fileID: 11400000, guid: 82f043de963429a6fa5ea399c5ae88d8, type: 2}
+    m_SchemaDisplayOrder:
+    - Content_BundledAssetGroupSchema
+    - Content_ContentUpdateGroupSchema
+  m_IncludeInBuild: 1
+  m_IncludeInBuildMigrated: 1

@@ -1,0 +1,86 @@
+{
+  "id": "magic_mushroom",
+  "regions": [
+    {
+      "id": 1,
+      "name": "Mushroom Cap",
+      "suggestedHex": "#FF6B8B",
+      "centroidX": 0.410,
+      "centroidY": 0.653
+    },
+    {
+      "id": 2,
+      "name": "Cap Spots",
+      "suggestedHex": "#FFF3B0",
+      "centroidX": 0.477,
+      "centroidY": 0.766
+    },
+    {
+      "id": 3,
+      "name": "Cap Gills",
+      "suggestedHex": "#FFD6E0",
+      "centroidX": 0.500,
+      "centroidY": 0.517
+    },
+    {
+      "id": 4,
+      "name": "Mushroom Stem",
+      "suggestedHex": "#FFF1E6",
+      "centroidX": 0.500,
+      "centroidY": 0.375
+    },
+    {
+      "id": 5,
+      "name": "Mini Mushroom Cap",
+      "suggestedHex": "#FF9F43",
+      "centroidX": 0.674,
+      "centroidY": 0.392
+    },
+    {
+      "id": 6,
+      "name": "Botanical Leaf",
+      "suggestedHex": "#74C69D",
+      "centroidX": 0.308,
+      "centroidY": 0.365
+    },
+    {
+      "id": 7,
+      "name": "Mossy Mound",
+      "suggestedHex": "#95D5B2",
+      "centroidX": 0.500,
+      "centroidY": 0.204
+    }
+  ],
+  "tracePoints": [
+    { "x": 0.500, "y": 0.844 },
+    { "x": 0.625, "y": 0.822 },
+    { "x": 0.728, "y": 0.742 },
+    { "x": 0.785, "y": 0.618 },
+    { "x": 0.788, "y": 0.542 },
+    { "x": 0.715, "y": 0.530 },
+    { "x": 0.610, "y": 0.502 },
+    { "x": 0.614, "y": 0.422 },
+    { "x": 0.695, "y": 0.430 },
+    { "x": 0.735, "y": 0.370 },
+    { "x": 0.698, "y": 0.348 },
+    { "x": 0.700, "y": 0.268 },
+    { "x": 0.788, "y": 0.242 },
+    { "x": 0.826, "y": 0.175 },
+    { "x": 0.780, "y": 0.152 },
+    { "x": 0.500, "y": 0.152 },
+    { "x": 0.220, "y": 0.152 },
+    { "x": 0.174, "y": 0.175 },
+    { "x": 0.212, "y": 0.242 },
+    { "x": 0.295, "y": 0.268 },
+    { "x": 0.248, "y": 0.345 },
+    { "x": 0.232, "y": 0.455 },
+    { "x": 0.312, "y": 0.415 },
+    { "x": 0.382, "y": 0.495 },
+    { "x": 0.285, "y": 0.530 },
+    { "x": 0.212, "y": 0.542 },
+    { "x": 0.215, "y": 0.618 },
+    { "x": 0.272, "y": 0.742 },
+    { "x": 0.375, "y": 0.822 },
+    { "x": 0.500, "y": 0.844 }
+  ]
+}
