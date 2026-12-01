@@ -69,12 +69,15 @@ namespace ChromaPop.Editor
                     AssetDatabase.ImportAsset("Assets/Art/UI/app_icon_bg_1024.png");
                     bgTex = AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Art/UI/app_icon_bg_1024.png");
                 }
+                var adaptiveIcons = PlayerSettings.GetPlatformIcons(NamedBuildTarget.Android, AndroidPlatformIconKind.Adaptive);
+                foreach (var icon in adaptiveIcons)
+                {
+                    icon.SetTexture(iconTex, 0);  // foreground layer
+                    icon.SetTexture(bgTex, 1);    // background layer
+                }
                 PlayerSettings.SetPlatformIcons(NamedBuildTarget.Android,
-                    UnityEditor.Android.AndroidPlatformIconKind.Adaptive,
-                    new[]
-                    {
-                        CreateAdaptiveIcon(iconTex, bgTex)
-                    });
+                    AndroidPlatformIconKind.Adaptive,
+                    adaptiveIcons);
             }
 
             AssetDatabase.SaveAssets();
@@ -1110,15 +1113,6 @@ namespace ChromaPop.Editor
             rect.anchorMax = max;
             rect.anchoredPosition = pos;
             rect.sizeDelta = size;
-        }
-
-        private static PlatformIcon CreateAdaptiveIcon(Texture2D foreground, Texture2D background)
-        {
-            var icons = PlayerSettings.GetPlatformIcons(NamedBuildTarget.Android, AndroidPlatformIconKind.Adaptive);
-            var icon = icons.Length > 0 ? icons[0] : new PlatformIcon();
-            icon.SetTexture(foreground, 0);  // foreground layer
-            icon.SetTexture(background, 1);  // background layer
-            return icon;
         }
     }
 }
