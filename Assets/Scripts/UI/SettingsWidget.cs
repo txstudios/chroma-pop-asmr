@@ -14,11 +14,14 @@ namespace ChromaPop.UI
     /// </summary>
     public sealed class SettingsWidget : MonoBehaviour, IWidget, IInjectable
     {
+        private const string PrivacyPolicyUrl = "https://txstudios.github.io/chroma-pop-asmr/privacy-policy.html";
+
         [SerializeField] private Slider _musicSlider;
         [SerializeField] private Slider _sfxSlider;
         [SerializeField] private Toggle _hapticsToggle;
         [SerializeField] private Toggle _traceToggle;
         [SerializeField] private Button _resetProgressButton;
+        [SerializeField] private Button _privacyPolicyButton;
         [SerializeField] private Button _closeButton;
 
         private IColoringProgressService _progress;
@@ -65,6 +68,7 @@ namespace ChromaPop.UI
             }
 
             if (_resetProgressButton != null) _resetProgressButton.onClick.AddListener(OnResetProgress);
+            if (_privacyPolicyButton != null) _privacyPolicyButton.onClick.AddListener(OnPrivacyPolicyTapped);
             if (_closeButton != null) _closeButton.onClick.AddListener(UniTask.UnityAction(CloseAsync, _cts.Token));
         }
 
@@ -75,6 +79,7 @@ namespace ChromaPop.UI
             if (_hapticsToggle != null) _hapticsToggle.onValueChanged.RemoveAllListeners();
             if (_traceToggle != null) _traceToggle.onValueChanged.RemoveAllListeners();
             if (_resetProgressButton != null) _resetProgressButton.onClick.RemoveAllListeners();
+            if (_privacyPolicyButton != null) _privacyPolicyButton.onClick.RemoveAllListeners();
             if (_closeButton != null) _closeButton.onClick.RemoveAllListeners();
 
             _cts?.Cancel();
@@ -105,6 +110,13 @@ namespace ChromaPop.UI
             _audio?.PlaySwatchClick();
             _haptics?.PulseSelection();
             _progress?.ResetAllProgress();
+        }
+
+        private void OnPrivacyPolicyTapped()
+        {
+            _audio?.PlaySwatchClick();
+            _haptics?.PulseSelection();
+            Application.OpenURL(PrivacyPolicyUrl);
         }
 
         private async UniTaskVoid CloseAsync(CancellationToken cToken)

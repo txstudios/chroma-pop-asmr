@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using ChromaPop.Bootstrap;
 using ChromaPop.Gameplay;
+using UnityEditor.Android;
 using ChromaPop.UI;
 using TMPro;
 using UniTx.Audio;
@@ -13,6 +14,7 @@ using UnityEditor;
 using UnityEditor.AddressableAssets;
 using UnityEditor.AddressableAssets.Settings;
 using UnityEditor.AddressableAssets.Settings.GroupSchemas;
+using UnityEditor.Build;
 using UnityEditor.SceneManagement;
 using UnityEditor.U2D;
 using UnityEngine;
@@ -28,6 +30,97 @@ namespace ChromaPop.Editor
 {
     public static class ChromaPopSceneBuilder
     {
+        [MenuItem("ChromaPop/Configure Android Production")]
+        public static void ConfigureAndroidProduction()
+        {
+            PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android, "com.txstudios.chromapopasmr");
+            PlayerSettings.SetScriptingBackend(NamedBuildTarget.Android, ScriptingImplementation.IL2CPP);
+            PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
+            PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel25;
+            PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevelAuto;
+            PlayerSettings.bundleVersion = "1.0.0";
+            PlayerSettings.Android.bundleVersionCode = 1;
+            PlayerSettings.defaultInterfaceOrientation = UIOrientation.Portrait;
+
+            EditorUserBuildSettings.buildAppBundle = true;
+            EditorUserBuildSettings.androidBuildSystem = AndroidBuildSystem.Gradle;
+
+            PlayerSettings.Android.useCustomKeystore = true;
+            PlayerSettings.Android.keystoreName = "/home/tx/.android/txstudios-chromapop-upload.keystore";
+            PlayerSettings.Android.keyaliasName = "chromapop_upload";
+
+            var iconTex = AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Art/UI/app_icon_1024.png");
+            if (iconTex != null)
+            {
+                // Standard application icon (all sizes)
+                PlayerSettings.SetIcons(NamedBuildTarget.Android, new[] { iconTex }, IconKind.Application);
+
+                // Adaptive icon for Android 8.0+ (API 26+)
+                // Foreground = full artwork, Background = solid brand purple
+                var bgTex = AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Art/UI/app_icon_bg_1024.png");
+                if (bgTex == null)
+                {
+                    // Create a solid brand-colour background texture if it doesn't exist yet
+                    bgTex = new Texture2D(1, 1, TextureFormat.RGB24, false);
+                    bgTex.SetPixel(0, 0, new Color(0.44f, 0.35f, 0.80f));
+                    bgTex.Apply();
+                    var bgBytes = bgTex.EncodeToPNG();
+                    File.WriteAllBytes("Assets/Art/UI/app_icon_bg_1024.png", bgBytes);
+                    AssetDatabase.ImportAsset("Assets/Art/UI/app_icon_bg_1024.png");
+                    bgTex = AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Art/UI/app_icon_bg_1024.png");
+                }
+                var adaptiveIcons = PlayerSettings.GetPlatformIcons(NamedBuildTarget.Android, AndroidPlatformIconKind.Adaptive);
+                foreach (var icon in adaptiveIcons)
+                {
+                    icon.SetTexture(iconTex, 0);  // foreground layer
+                    icon.SetTexture(bgTex, 1);    // background layer
+                }
+                PlayerSettings.SetPlatformIcons(NamedBuildTarget.Android,
+                    AndroidPlatformIconKind.Adaptive,
+                    adaptiveIcons);
+            }
+
+            AssetDatabase.SaveAssets();
+            Debug.Log("[ChromaPopSceneBuilder] Configured Android production PlayerSettings (com.txstudios.chromapopasmr, IL2CPP, ARM64, AAB, upload keystore).");
+        }
+
+        [MenuItem("ChromaPop/Build Android Production AAB")]
+        public static void BuildAndroidProductionAab()
+        {
+            ConfigureAndroidProduction();
+
+            var pass = Environment.GetEnvironmentVariable("CHROMA_KEYSTORE_PASS");
+            if (!string.IsNullOrEmpty(pass))
+            {
+                PlayerSettings.Android.keystorePass = pass;
+                PlayerSettings.Android.keyaliasPass = pass;
+            }
+
+            AddressableAssetSettings.CleanPlayerContent();
+            AddressableAssetSettings.BuildPlayerContent(out var addrResult);
+            if (!string.IsNullOrEmpty(addrResult.Error))
+            {
+                throw new InvalidOperationException($"Addressables build failed: {addrResult.Error}");
+            }
+
+            Directory.CreateDirectory("Build");
+            var options = new BuildPlayerOptions
+            {
+                scenes = new[] { "Assets/Scenes/Main.unity" },
+                locationPathName = "Build/ChromaPopASMR-v1.0.0.aab",
+                target = BuildTarget.Android,
+                options = BuildOptions.None
+            };
+
+            var report = BuildPipeline.BuildPlayer(options);
+            if (report.summary.result != UnityEditor.Build.Reporting.BuildResult.Succeeded)
+            {
+                throw new InvalidOperationException($"Android AAB build failed: {report.summary.result} ({report.summary.totalErrors} errors)");
+            }
+
+            Debug.Log($"[ChromaPopSceneBuilder] Android AAB built successfully: {options.locationPathName} ({report.summary.totalSize / (1024f * 1024f):F2} MB)");
+        }
+
         [MenuItem("ChromaPop/Build Project & Scene")]
         public static void BuildAll()
         {
@@ -652,7 +745,10 @@ namespace ChromaPop.Editor
             var traceToggle = CreateLabeledToggle("TraceToggle", panel.transform, "Outline Trace Step", -560, pillSprite);
 
             var resetBtn = CreateTextButton("ResetProgressButton", panel.transform, pillSprite, "Reset Progress", 26, new Color(0.98f, 0.88f, 0.90f, 1f), new Color(0.75f, 0.20f, 0.30f, 1f));
-            AnchorRect(resetBtn.GetComponent<RectTransform>(), new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0, 100), new Vector2(460, 82));
+            AnchorRect(resetBtn.GetComponent<RectTransform>(), new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0, 185), new Vector2(460, 82));
+
+            var privacyBtn = CreateTextButton("PrivacyPolicyButton", panel.transform, pillSprite, "Privacy Policy", 24, new Color(0.92f, 0.90f, 0.98f, 1f), new Color(0.44f, 0.38f, 0.70f, 1f));
+            AnchorRect(privacyBtn.GetComponent<RectTransform>(), new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0, 90), new Vector2(460, 72));
 
             var widget = root.AddComponent<SettingsWidget>();
             var so = new SerializedObject(widget);
@@ -661,6 +757,7 @@ namespace ChromaPop.Editor
             so.FindProperty("_hapticsToggle").objectReferenceValue = hapticsToggle;
             so.FindProperty("_traceToggle").objectReferenceValue = traceToggle;
             so.FindProperty("_resetProgressButton").objectReferenceValue = resetBtn;
+            so.FindProperty("_privacyPolicyButton").objectReferenceValue = privacyBtn;
             so.FindProperty("_closeButton").objectReferenceValue = closeBtn;
             so.ApplyModifiedPropertiesWithoutUndo();
 
